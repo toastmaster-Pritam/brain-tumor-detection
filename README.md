@@ -286,7 +286,7 @@ Contributions are welcome! Please follow these steps:
 
 ## 🙏 Acknowledgments
 
-- Dataset: [Kaggle Brain Tumor Detection Dataset](https://www.kaggle.com/datasets/brain-tumor)
+- Dataset: [Kaggle Brain Tumor Detection Dataset](https://www.kaggle.com/datasets/toastmasterpritam/brain-tumor)
 - Pre-trained Model: VGG16 from PyTorch's torchvision
 - Inspiration: Medical AI research community
 
